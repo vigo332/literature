@@ -55,6 +55,7 @@ Lush marshes stretch beyond marshes; tall coconut palms stand beside palms.
 
 By the serene shores, sand glistens like snow, with scarce a soul in sight under the bright sun.
 
+
 Under a clear sky without a lone shadow, silver sails dot the azure sea.
 
 The warm sun glows without melting the wax; a gentle breeze enchants the soul.
@@ -76,8 +77,8 @@ Time and again come gentle nibbles, yet in the end, not a single catch.
 
 Unmindful of the sinking sun, I let time slip past unnoticed.
 
-
 The setting sun lingers as if reluctant to leave; only when city lights bloom do we return.
+
 
 A longtime traveler here, I have made this foreign land my home.
 
@@ -87,11 +88,14 @@ At thirty, I struggled to stand firm; at forty, doubts still lingered.
 
 At fifty, Heaven’s mandate remained a mystery; in later years, I have forgotten age altogether.
 
-Though my footsteps follow earthly paths, my spirit knows no East or West.
+Though my footsteps follow earthly paths, my spirit roams no boundaries.
 
 May a fine autumn catch prepare the way to foresee and welcome the early spring.
 
 Traveling these familiar lands with my wife, I record these scenes in this verse.
+
+
+Postscript: In years past, traveling in South Florida, I often delighted in the joy of autumn fishing; today, returning to these old haunts with my wife and moved by the season and scenery, I have written this piece. Beginning in memory and ending in return, it views today’s ageless heart through the eyes of yesterday’s youth.
 
 
 
