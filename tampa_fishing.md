@@ -2,14 +2,14 @@
 
 
 尝忆秋渔趣 聊做少年游
-纽都霜如铁 南佛春不觉
+纽都霜如铁 南佛春未休
 旖旎长船岛 悠然坦帕湾
 青青泽外泽 立立椰林椰
 良渚沙如雪 白日袅人烟
 
 晴空无孤影 碧海多银帆
 暖阳蜡不化 和风人自迷
-嘈嘈客弗尽 粼粼浪不兴
+转棹向长桥 粼粼浪不兴
 魟鲷桥下戏 乌鲛水里追
 灰鹕逐于前 白鹭繇云天
 虎鲨时巡弋 巨鲸犹太息
@@ -47,7 +47,7 @@ The following is translated with AI:
 
 Recalling the joy of autumn fishing, I set out as if on a youthful jaunt.
 
-In New York, the frost is hard as iron; in South Florida, spring lingers unnoticed.
+In New York, the frost is hard as iron; in South Florida, spring lingers without end.
 
 Enchanting is Longboat Key, and tranquil is Tampa Bay.
 
@@ -60,7 +60,7 @@ Under a clear sky without a lone shadow, silver sails dot the azure sea.
 
 The warm sun glows without melting the wax; a gentle breeze enchants the soul.
 
-Bustling crowds linger endlessly, yet the shimmering waves remain calm.
+Turning the oar toward the long bridge, shimmering ripples lie calm and unruffled.
 
 Stingrays and snappers frolic beneath the bridge; blacktip sharks chase through the waters.
 
@@ -77,7 +77,7 @@ Time and again come gentle nibbles, yet in the end, not a single catch.
 
 Unmindful of the sinking sun, I let time slip past unnoticed.
 
-The setting sun lingers as if reluctant to leave; only when city lights bloom do we return.
+The setting sun lingers as I am reluctant to leave; only when city lights bloom do we return.
 
 
 A longtime traveler here, I have made this foreign land my home.
