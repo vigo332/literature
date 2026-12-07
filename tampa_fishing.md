@@ -8,15 +8,15 @@
 良渚沙如雪 白日袅人烟
 
 晴空无孤影 碧海多银帆
-暖阳镴不化 和风人自迷
+暖阳蜡不化 和风人自迷
 嘈嘈客弗尽 粼粼浪不兴
 魟鲷桥下戏 乌鲛水里追
 灰鹕逐于前 白鹭繇云天
 虎鲨时巡弋 巨鲸犹太息
 
 垂髫从嬉戏 耄耋勤于竿
-买虾为做犗 引丝来系钩
-频频有小啅 念念无实获
+买虾为做馈 引丝来系钩
+频频有小嘬 念念无实获
 曜斜不为意 光阴纵我瞒
 夕阳无思去 华灯始复还
 
@@ -24,11 +24,71 @@
 从学太西界 弱冠出山关
 而立尝难立 不惑终有惑
 天命不知命 他年已忘年
-行作有阡陌 意气无东西
+行止有阡陌 意气无东西
 愿得秋鱼好 换来春早料
-携妻游故地 暦景成此篇
+携妻游故地 历景成此篇
 
 
 12/5/26
 12/6 改
+12/7 AI改
+
+
+
+The following is translated with AI:
+
+
+
+# Autumn Fishing in South Florida
+
+Recalling the joy of autumn fishing, I set out as if on a youthful jaunt.
+
+In New York, the frost is hard as iron; in South Florida, spring lingers unnoticed.
+
+Enchanting is Longboat Key, and tranquil is Tampa Bay.
+
+Lush marshes stretch beyond marshes; tall coconut palms stand beside palms.
+
+
+By the serene shores, sand glistens like snow, while gentle smoke drifts under the bright sun.
+
+Under a clear sky without a lone shadow, silver sails dot the azure sea.
+
+The warm sun glows without melting the wax; a gentle breeze enchants the soul.
+
+Bustling crowds linger endlessly, yet the shimmering waves remain calm.
+
+Stingrays and snappers frolic beneath the bridge; blacktip sharks chase through the waters.
+
+Brown pelicans glide ahead, while white egrets soar across the clouds.
+
+Tiger sharks patrol from time to time, and giant whales heave deep sighs.
+
+
+Young children play freely by the shore; the elderly tend diligently to their rods.
+
+Buying shrimp to offer as a gift to the sea, I draw the line and tie the hook.
+
+Time and again come gentle nibbles, yet in the end, not a single catch.
+
+Unmindful of the sinking sun, I let time slip past unnoticed.
+
+
+The setting sun lingers as if reluctant to leave; only when city lights bloom do we return.
+
+A longtime traveler here, I have made this foreign land my home.
+
+I came across the Pacific to study, leaving my homeland passes in my youth.
+
+At thirty, I struggled to stand firm; at forty, doubts still lingered.
+
+At fifty, Heaven’s mandate remained a mystery; in later years, I have forgotten age altogether.
+
+Though my footsteps follow earthly paths, my spirit knows no East or West.
+
+May a fine autumn catch prepare the way to foresee and welcome the early spring.
+
+Traveling these familiar lands with my wife, I record these scenes in this verse.
+
+
 
