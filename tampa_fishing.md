@@ -49,8 +49,7 @@ Enchanting is Longboat Key, and tranquil is Tampa Bay.
 
 Lush marshes stretch beyond marshes; tall coconut palms stand beside palms.
 
-
-By the serene shores, sand glistens like snow, while gentle smoke drifts under the bright sun.
+By the serene shores, sand glistens like snow, with scarce a soul in sight under the bright sun.
 
 Under a clear sky without a lone shadow, silver sails dot the azure sea.
 
