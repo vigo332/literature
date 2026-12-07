@@ -26,7 +26,7 @@
 天命不知命 他年已忘年
 行止有阡陌 意气无东西
 愿得秋鱼好 换来春早料
-携妻游故地 酵酒成此篇
+携妻游故地 醮酒成此篇
 
 
 12/5/26
@@ -92,7 +92,7 @@ Though my footsteps follow earthly paths, my spirit roams no boundaries.
 
 May a fine autumn catch prepare the way to foresee and welcome the early spring.
 
-Traveling these familiar lands with my wife, I brew these memories into verse.
+Traveling these familiar lands with my wife, I pour a libation to the years and weave these scenes into verse.
 
 Postscript: In years past, traveling in South Florida, I often delighted in the joy of autumn fishing; today, returning to these old haunts with my wife and moved by the season and scenery, I have written this piece. Beginning in memory and ending in return, it views today’s ageless heart through the eyes of yesterday’s youth.
 
