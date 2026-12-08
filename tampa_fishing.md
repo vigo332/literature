@@ -1,7 +1,7 @@
 # 南佛秋渔
 
 
-尝忆秋渔趣 聊做少年游
+尝忆秋渔乐 再做少年游
 纽都霜如铁 南佛春未休
 旖旎长船岛 悠然坦帕湾
 青青泽外泽 立立椰林椰
@@ -9,10 +9,10 @@
 
 晴空无孤影 碧海多银帆
 暖阳蜡不化 和风人自迷
-转棹向长桥 粼粼浪不兴
-魟鲷桥下戏 乌鲛水里追
+转棹向长桥 粼粼波不兴
+魟鲷桥下戏 乌鲛水里寻
 灰鹕逐于前 白鹭繇云天
-虎鲨时巡弋 巨鲸犹太息
+虎鲨时巡弋 巨鲸太息间
 
 垂髫从嬉戏 耄耋勤于竿
 买虾为做馈 引丝来系钩
@@ -45,7 +45,7 @@ The following is translated with AI:
 
 # Autumn Fishing in South Florida
 
-Recalling the joy of autumn fishing, I set out as if on a youthful jaunt.
+Recalling the joy of autumn fishing, I set out once more on a youthful jaunt.
 
 In New York, the frost is hard as iron; in South Florida, spring lingers without end.
 
@@ -62,7 +62,7 @@ The warm sun glows without melting the wax; a gentle breeze enchants the soul.
 
 Turning the oar toward the long bridge, shimmering ripples lie calm and unruffled.
 
-Stingrays and snappers frolic beneath the bridge; blacktip sharks chase through the waters.
+Stingrays and snappers frolic beneath the bridge; black mackerel prowl through the waters.
 
 Brown pelicans glide ahead, while white egrets soar across the clouds.
 
